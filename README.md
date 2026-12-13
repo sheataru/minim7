@@ -27,3 +27,5 @@ if you are unhappy with the minim7's default firmware, you can write your own.
 4. **change the keys:** open `qmk_firmware/keyboards/minim7/keymaps/<your_name>/keymap.c` and swap the 7 keycodes inside `LAYOUT(...)` to whatever you want (see the [QMK keycodes list](https://qmk.fm) for valid names): ```c const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = { [0] = LAYOUT( KC_A, KC_S, KC_D, KC_F, // top 4 keys KC_Z, KC_X, KC_C // bottom 3 keys ) }; ```
 
 5.  **compile it:** run `qmk compile -kb minim7 -km <your_name>` in your terminal. it will spit out a brand new `.uf2` file in your `qmk_firmware` folder that you can flash using the exact same drag-and-drop steps above!
+
+[![view pCB on kicanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/sheataru/minim7/tree/main/pcb)

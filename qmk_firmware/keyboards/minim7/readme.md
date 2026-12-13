@@ -11,7 +11,7 @@ a cute multi-purpose keypad, for rhythm games!
 
 the minim7 uses QMK, meaning it is very easy to flash and change the boards firmware. in order to flash the default firmware, [download the default firmware in the form of a .uf2 file.](https://github.com/sheataru/minim7/tree/main/qmk_firmware)
 
-next, enter the bootloader by holding the BOOTSEL button on the kb2040 while plugging in the usb cable. wait for the os to detect your device, and simply drag and drop the file onto the board.
+next, enter the bootloader by holding the BOOTSEL button on the kb2040 (or, if you have already installed the default firmware, hold the bottom 3 keys) while plugging in the usb cable. wait for the os to detect your device, and simply drag and drop the file onto the board.
 
 and then, youre done! assemble the case, and play games to your hearts contempt on your brand new minim7!
 

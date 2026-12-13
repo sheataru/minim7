@@ -16,3 +16,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_Z,   KC_X,   KC_C
     )
 };
+
+const uint16_t PROGMEM boot_combo[] = {KC_Z, KC_X, KC_C, COMBO_END};
+
+combo_t key_combos[] = {
+    COMBO(boot_combo, QK_BOOT),
+};

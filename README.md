@@ -5,7 +5,7 @@ a cute multi-purpose keypad, for rhythm games!
 * maintainer: [shea](https://github.com/sheataru)
 * hardware: custom PCB, adafruit KB2040
 
-the minim7 is a multi-purpose 7 key keypad for rhythm games. i put the keys in a 4 + 3 arrangement, in order to make the keypad suitable for use with osu!std and vsrgs up to 7 keys.
+the minim7 is a multi-purpose 7 key keypad for rhythm games. i put the keys in a 4 + 3 arrangement, in order to make the keypad suitable for use with osu!std and vsrgs up to 7 keys. i designed it as part of hack club's fabricate program!
 
 ![](https://fabricate.hackclub-assets.com/f9cc6dd697d95bdbcb350a494d7ddc32c8bb591ba4c99c939d36476f11bc0515/image-png/b9391138-7044-4073-bf25-582fa0a1313e.PNG)
 

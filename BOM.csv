@@ -1,0 +1,9 @@
+part,quantity,use,price (IN EUR)
+case printing (JLC CNC),1,the case for the board,£12.45
+pcb (JLC PCB),1,making the components work,£6.59
+switches,7,input,already own
+kb2040,1,devboard,£20.35
+keycaps,7,making switches able to press,already own
+headers,2,soldering the kb2040 to pcb,£5.66
+,,,TOTAL
+,,,£45.05

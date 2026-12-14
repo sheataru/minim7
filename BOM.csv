@@ -1,9 +1,8 @@
-part,link,quantity,use,price (IN EUR)
-case printing (JLC CNC),https://jlcpcb.com/,1,the case for the board,£12.45
-pcb (JLC PCB),https://jlc3dp.com/3d-printing-quote,1,making the components work,£6.59
-switches,https://www.reichelt.com/ie/en/shop/product/cherry_mx_silent_red_-_key_module_-_snap_fastening-361531?country=ie&CCTYPE=private&LANGUAGE=en,7,input,already own
-kb2040,https://eckstein-shop.de/Adafruit-KB2040-EN,1,devboard,£20.35
-keycaps,none,7,making switches able to press,already own
-headers,https://amzn.eu/d/04nyP5qC,2,soldering the kb2040 to pcb,£5.66
-,,,,TOTAL
-,,,,£45.05
+Part,Type,Quantity,Unit price (EUR),Line total (EUR),Link,Vendor,Funding,Notes,use
+case printing (JLC CNC),3D printed,1,12.45,12.45,https://jlc3dp.com/3d-printing-quote,JLC3DP,Grant,,the case for the board
+pcb (JLC PCB),PCB,1,6.59,6.59,https://jlcpcb.com,JLCPCB,Grant,,making the components work
+switches,Part,7,,,,,Paying myself,,input
+kb2040,Part,1,,20.35,https://eckstein-shop.de/Adafruit-KB2040-EN,Eckstein,Grant,,devboard
+keycaps,Part,7,,,,,Paying myself,,making switches able to press
+headers,Part,2,,5.66,https://amzn.eu/d/04nyP5qC,Amazon,Grant,cant get these in a smaller quantity unfortuantely,soldering the kb2040 to pcb
+Total,,,,45.05,,,,,

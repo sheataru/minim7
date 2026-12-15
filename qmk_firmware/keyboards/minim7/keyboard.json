@@ -2,7 +2,8 @@
     "manufacturer": "shea",
     "keyboard_name": "minim7",
     "maintainer": "sheataru",
-    "development_board": "kb2040",
+    "processor": "RP2040",
+    "bootloader": "rp2040",
     "diode_direction": "COL2ROW",
     "features": {
         "bootmagic": true,
@@ -13,8 +14,8 @@
         "nkro": true
     },
     "matrix_pins": {
-        "cols": ["GP2", "GP3", "GP4", "GP5"],
-        "rows": ["GP29", "GP28"]
+        "cols": ["GP29", "GP28", "GP27", "GP26"],
+        "rows": ["GP6", "GP7"]
     },
     "url": "",
     "usb": {

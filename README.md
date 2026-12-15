@@ -3,7 +3,7 @@
 a cute multi-purpose keypad, for rhythm games!
 
 * maintainer: [shea](https://github.com/sheataru)
-* hardware: custom PCB, adafruit KB2040
+* hardware: custom PCB, xiao rp2040
 
 the minim7 is a multi-purpose 7 key keypad for rhythm games. i put the keys in a 4 + 3 arrangement, in order to make the keypad suitable for use with osu!std and vsrgs up to 7 keys. i designed it as part of hack club's fabricate program!
 
@@ -15,7 +15,7 @@ the minim7 is a multi-purpose 7 key keypad for rhythm games. i put the keys in a
 
 the minim7 uses QMK, meaning it is very easy to flash and change the boards firmware. in order to flash the default firmware, [download the default firmware in the form of a .uf2 file.](https://github.com/sheataru/minim7/tree/main/qmk_firmware)
 
-next, enter the bootloader by holding the BOOTSEL button on the kb2040 (or, if you have already installed the default firmware, hold the bottom 3 keys) while plugging in the usb cable. wait for the os to detect your device, and simply drag and drop the file onto the board.
+next, enter the bootloader by holding the B  button on the rp2040 (or, if you have already installed the default firmware, hold the bottom 3 keys) while plugging in the usb cable. wait for the os to detect your device, and simply drag and drop the file onto the board.
 
 and then, youre done! assemble the case, and play games to your hearts contempt on your brand new minim7!
 

@@ -3,7 +3,7 @@ title: "minim7"
 github: "https://github.com/sheataru/minim7"
 description: "a cute multi-purpose keypad, for rhythm games!"
 created_at: "2026-12-12"
-total_time: "10h 18m"
+total_time: "12h 18m"
 ---
 
 # December 12, 2026: started the project, made v0.1 of the pcb and case
@@ -105,3 +105,36 @@ great day today! hopefully my account gets id verified soon and i can submit the
 _yet another awesome render!!!_
 
 **Total time spent: 2h 30m**
+
+# December 15, 2026: update pcb with a new mcu + fixes + updated firmware!
+<!-- fabricate:entry 6441 -->
+
+my submission was returned to me and it went better than i thought honestly! turns out i need to move (or change) the mcu, who couldve guessed :clueless:
+the full list of suggestions was as follows:
+- try printing legion by hack club instead of jlc3dp to cut down on costs
+- add proper entries for shipping cost in BOM
+- strong suggestion to either move kb2040 or change to xiao rp2040
+- use thicker traces (around .3mm)
+- add more stitching vias
+![](https://fabricate.hackclub-assets.com/74c463e0ef6aef83e72557fab92442840ccd1c30105d1bd769ef99304e335361/image-png/image.png)
+_the scary list_
+
+i started off with the pcb. i ended up changing to an rp2040 instead of moving the kb2040 in order to avoid adjustments to the case. this was rather painless, took me about an hour to replace the board and redo all the traces. speaking of traces, i changed the thickness to .3mm as was suggested.
+
+![](https://fabricate.hackclub-assets.com/f8a0bf4f9a4a653a0af8ac1ec498fc1bd0234da446f3e31c56d89f9c92556f1a/image-png/image.png)
+_the new schematic!_
+![](https://fabricate.hackclub-assets.com/4a4def3009431c60778f9c0add18cde6d157d9142d8515a21db403d2667614e1/image-png/image.png)
+_the new pcb!_
+
+one slight flaw is clearance with the pins. with standard headers, it should be enough, but i can always snip the pins a small bit if there are clearance issues.
+this change also means i needed to update the firmware, which didnt take long at all since the rp2040 and kb2040 are really similiar.
+
+![](https://fabricate.hackclub-assets.com/ca904cafb82da2c4c1cc690a3871b88380438b53e2219aa5c536a13a81c1623b/image-png/image.png)
+_the updated keyboard.json_
+
+naturally all of these changes were also published to the github repo for the project ^^
+i also updated the bom including details about shipping prices. as for 3d printing, i am familiar enough with the irish mailing system to know that shipping alone will cost more from a printing legion request than the entire print + shipping would from jlc3dp. i am also planning on printing the cases enclosure with transparent 8001 resin, which i am not sure will be available.
+
+hope this gets approved this time round ^^
+
+**Total time spent: 2h**
